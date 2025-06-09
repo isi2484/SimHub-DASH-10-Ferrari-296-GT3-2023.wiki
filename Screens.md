@@ -6,12 +6,17 @@ Idle (nicht Original)
 
 ***
 Race1 (Orginal)
+![image](https://github.com/user-attachments/assets/8e497b84-d006-479c-b1dd-802f7f19a83b)
 
 ***
 Race2 (nicht Orginal)
+> In Progress
 ***
 Qualy1 (Orginal)
+![image](https://github.com/user-attachments/assets/fc7dc31b-6cbe-4b58-b698-d36f4ef37bd9)
 
+Qualy2 (nicht Orginal)
+In Progress
 ***
 Strategy1 (nicht Orginal)
 ![image](https://github.com/user-attachments/assets/0abeb87f-f06d-4db0-ab89-46e1598f1303)
