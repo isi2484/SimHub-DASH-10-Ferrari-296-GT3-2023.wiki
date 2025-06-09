@@ -6,7 +6,7 @@ Idle (nicht Original)
 
 ***
 Race1 (Orginal)
-![image](https://github.com/user-attachments/assets/8e497b84-d006-479c-b1dd-802f7f19a83b)
+![image](https://github.com/user-attachments/assets/8254184a-f81e-444f-b973-268308c2dd0a)
 
 ***
 Race2 (nicht Orginal)
