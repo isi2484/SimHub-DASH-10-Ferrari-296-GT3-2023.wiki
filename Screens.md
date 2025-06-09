@@ -6,6 +6,7 @@ Idle (nicht Original)
 
 ***
 Race1 (Orginal)
+
 ***
 Race2 (nicht Orginal)
 ***
@@ -13,4 +14,7 @@ Qualy1 (Orginal)
 
 ***
 Strategy1 (nicht Orginal)
+![image](https://github.com/user-attachments/assets/0abeb87f-f06d-4db0-ab89-46e1598f1303)
+
 Strategy2 (nicht Orginal)
+![image](https://github.com/user-attachments/assets/888b2351-5217-4dcb-8dc0-60b590294564)
