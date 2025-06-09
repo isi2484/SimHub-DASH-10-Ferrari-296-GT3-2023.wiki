@@ -17,4 +17,5 @@ Strategy1 (nicht Orginal)
 ![image](https://github.com/user-attachments/assets/0abeb87f-f06d-4db0-ab89-46e1598f1303)
 
 Strategy2 (nicht Orginal)
-![image](https://github.com/user-attachments/assets/888b2351-5217-4dcb-8dc0-60b590294564)
+![image](https://github.com/user-attachments/assets/181e0c23-008e-47ff-81ef-fc074b5d6a71)
+
