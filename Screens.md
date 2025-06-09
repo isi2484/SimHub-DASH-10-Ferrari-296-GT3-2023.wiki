@@ -1,0 +1,6 @@
+* Idle ()
+* Race1 ()
+Race2 ()
+Qualy1 ()
+Strategy1 ()
+Strategy2 ()
